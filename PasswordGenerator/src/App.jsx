@@ -12,7 +12,7 @@ const App = () => {
   
   const passwordGenerator = useCallback(() => {
     let pass = "";
-    let str = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
+    let str = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqlkjeoituvwxyz"; 
 
     if (number) str += "0123456789";
     if (character) str += "@$#&%?!*/";
@@ -20,7 +20,7 @@ const App = () => {
     for (let i = 0; i <= length; i++) {
       let char = Math.floor(Math.random() * str.length);
       pass += str.charAt(char);
-    }
+    } 
 
     setPassword(pass);
   },[length, number, character, setPassword]);
