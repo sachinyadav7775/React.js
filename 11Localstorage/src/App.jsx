@@ -17,7 +17,7 @@ const App = () => {
   }
 
   localStorage.setItem('user',JSON.stringify(user))
-  const usr = JSON.parse(localStorage.getItem('user'))
+  const usr = JSON.parse(localStorage.getItem('user'))    
   console.log(usr)
 
   return (
