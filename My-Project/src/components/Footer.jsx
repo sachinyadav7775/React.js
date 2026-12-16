@@ -22,7 +22,7 @@ const Footer = () => {
                     <div>
                         <Link to="/" className="flex items-center gap-2">
                             <span className="text-green-400">
-                                <LiaSkyatlas size={40} />
+                                <LiaSkyatlas size={40} /> 
                             </span>
 
                             <h2 className="text-3xl font-bold tracking-tight">
