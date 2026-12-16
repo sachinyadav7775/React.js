@@ -56,7 +56,7 @@ const contacts = [
     role: "HR Manager",
     location: "Pune, India",
     email: "emma@gmail.com",
-    phone: "+001 (987) 654-3214",
+    phone: "+001 (987) 654-3204",
     image: "https://images.unsplash.com/photo-1534030347209-467a5b0ad3e6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fG1lbnxlbnwwfHwwfHx8MA%3D%3D",
   },
   {
