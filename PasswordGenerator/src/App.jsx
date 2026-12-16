@@ -17,7 +17,7 @@ const App = () => {
     if (number) str += "0123456789";
     if (character) str += "@$#&%?!*/";
 
-    for (let i = 0; i <= length; i++) {
+    for (let i = 0; i <= length; i++) {   
       let char = Math.floor(Math.random() * str.length);
       pass += str.charAt(char);
     } 
