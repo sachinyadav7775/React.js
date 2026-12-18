@@ -11,7 +11,7 @@ const Footer = () => {
 
     return (
 
-        <footer className="relative z-10 mt-20 border-t border-white/10 bg-[#080b09] px-6 pt-14 pb-6 text-white sm:px-10 lg:px-20 xl:px-32">
+        <footer className="relative z-10 mt-20 border-t border-white/10 bg-[#080b09] px-6 pt-14 pb-6 text-white sm:px-10 lg:px-20 xl:px-32">  
 
             <div className="mx-auto max-w-7xl">
 
