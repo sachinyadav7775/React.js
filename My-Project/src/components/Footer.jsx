@@ -48,7 +48,7 @@ const Footer = () => {
                             <li>
                                 <Link to="/"
                                     className="transition hover:text-green-400">
-                                    Home
+                                    Home 
                                 </Link>
                             </li>
 
