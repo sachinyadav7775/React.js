@@ -35,7 +35,7 @@ const Footer = () => {
                         </p>
 
                         <p className="mt-4 text-sm text-gray-500">
-                            Let's build something amazing together.
+                            Let's build something amazing together. 
                         </p>
                     </div>
 
