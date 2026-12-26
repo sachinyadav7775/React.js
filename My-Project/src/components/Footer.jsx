@@ -45,7 +45,7 @@ const Footer = () => {
                         <h3 className="mb-5 text-lg font-bold"> Quick Links </h3>
 
                         <ul className="space-y-3 text-gray-400">
-                            <li>
+                            <li> 
                                 <Link to="/"
                                     className="transition hover:text-green-400">
                                     Home 
