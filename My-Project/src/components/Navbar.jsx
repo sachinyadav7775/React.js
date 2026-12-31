@@ -31,7 +31,7 @@ const Navbar = () => {
                     <NavLink to="/" end className={linkStyle}>
                         Home
                     </NavLink>
-
+  
                     <NavLink to="/about" className={linkStyle}>
                         About
                     </NavLink>
@@ -43,14 +43,14 @@ const Navbar = () => {
                     <NavLink to="/contact" className={linkStyle}>
                         Contact
                     </NavLink>
-                </div>
+                </div>  
 
                 {/* Contact Button */}
                 <Link
                     to="/about"
                     className="rounded-full border border-green-400/60 px-4 py-2 text-sm font-semibold text-green-400 transition duration-300 hover:bg-green-400 hover:text-black sm:px-6 sm:py-2.5 sm:text-base"
                 >
-                    Let's Talk
+                    Let's Talk   
                 </Link>
 
             </nav>
