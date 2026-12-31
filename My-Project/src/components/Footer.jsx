@@ -99,7 +99,7 @@ const Footer = () => {
                             <a
                                 href="https://linkedin.com/"
                                 target="_blank"
-                                rel="noreferrer"
+                                rel="noreferrer"  
                                 aria-label="LinkedIn"
                                 className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-gray-300 transition duration-300 hover:-translate-y-1 hover:border-green-400 hover:text-green-400"
                             >
