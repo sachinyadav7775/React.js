@@ -83,7 +83,7 @@ const contacts = [
     role: "Product Manager",
     location: "Ahmedabad, India",
     email: "james@gmail.com",
-    phone: "+910 (987) 654-3217",
+    phone: "+910 (987) 654-3218",
     image: "https://plus.unsplash.com/premium_photo-1689977927774-401b12d137d6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8bWVufGVufDB8fDB8fHww",
   },
   {
