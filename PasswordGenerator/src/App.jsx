@@ -98,7 +98,7 @@ const App = () => {
               id='characterInput'
               className='cursor-pointer'
               onChange={() => {
-                setCharacter((prev) => !prev)
+                setCharacter((prev) => !prev)   
               }}
             />
             <label htmlFor="characterInput">Characters</label>
