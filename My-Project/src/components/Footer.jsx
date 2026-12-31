@@ -87,7 +87,7 @@ const Footer = () => {
                         <div className="flex items-center gap-4">
 
                             <a
-                                href="https://github.com/"
+                                href="https://github.com/"   
                                 target="_blank"
                                 rel="noreferrer"
                                 aria-label="GitHub"
@@ -156,7 +156,7 @@ const Footer = () => {
 
             </div>
 
-        </footer>
+        </footer>  
 
     )
     
